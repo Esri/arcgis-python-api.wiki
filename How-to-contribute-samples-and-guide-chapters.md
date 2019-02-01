@@ -6,7 +6,7 @@ Checkout this article https://www.esri.com/about/newsroom/wp-content/uploads/201
 ## Accessing the GIS data
 The Python API team maintains an ArcGIS Enterprise running at https://pythonapi.playground.esri.com/portal/home/. You can access this Enterprise GIS from your notebooks using the credentials **username**: `arcgis_python` and **password**: `amazing_arcgis_123`. Any outputs, maps, layers etc. created by this account would be periodically erased.
 
-To publish the layers required for your notebooks, use a different account: **username**: `api_data_owner`, **password**: email the maintainers of this repo. Once you publish the layers, delete protect it and share it for all in the organization.
+To publish the layers required for your notebooks, use a different account: **username**: `api_data_owner`, **password**: email the maintainers of this repo. Once you publish the layers, delete protect it and share it for all in the organization. Share the original data (for features, zip up the shape file or file geodatabase, for rasters, zip up the geoTIFF or imagery files) and upload it as an item inside the `original_data` folder.
 
 Thus the data usage pattern is to first publish your content using `api_data_owner` manually and then access it in the notebooks using the account `arcgis_python`. Esri holds ownership of the data you publish.
 
