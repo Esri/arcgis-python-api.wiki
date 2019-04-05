@@ -10,7 +10,7 @@ Before you learn about analyzing spatial data, you need to get familiar with you
  5. sharing your analysis - https://learn.arcgis.com/en/paths/sharing-and-collaboration/
 
 ### Getting to know about ArcGIS API for Python
-The lessons so far don’t involve any coding. But, the ones below do. These are bite sized tutorials of accomplishing some basic tasks using the Python API - called [Python Dev Labs](https://developers.arcgis.com/labs/?product=Python&topic=any). It would be good to try them out, particularly their challenges
+The lessons so far don’t involve any coding. But, the ones below do. These are bite sized tutorials of accomplishing some basic tasks using the Python API - called [Python Dev Labs](https://developers.arcgis.com/labs/?product=Python&topic=any). It would be good to try them out, particularly the challenge sections.
 
 ### Performing spatial analysis with ArcGIS API for Python
 Below are some examples that demonstrate how you perform analysis not just using Python API, but using some of the popular data analysis and plotting packages in the scientific Python ecosystem:
