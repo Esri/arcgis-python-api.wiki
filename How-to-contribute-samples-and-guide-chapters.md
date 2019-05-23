@@ -3,6 +3,15 @@ First off, thank you for writing for the ArcGIS API for Python. Below are some g
 ## Coding standards for your notebooks
 Checkout this article https://www.esri.com/about/newsroom/wp-content/uploads/2018/11/coding-standards-jupyter-ntbk.pdf for some guidelines on how to structure your notebooks and make them more reader friendly
 
+## Creating GIS connection
+To promote secure practices, create GIS connections using [profiles](https://developers.arcgis.com/python/guide/working-with-different-authentication-schemes/#Storing-your-credentialls-locally). We use the following reserved profile names 
+ - `your_online_profile` for `arcgis_python` account on ArcGIS Geosaurus Org
+ - `your_online_admin_profile` for notebooks that require administrative creds to run against AGO (very few notebooks fall under this category)
+ - `your_enterprise_profile` for `arcgis_python` account on PythonAPI Playground Enterprise
+ - `your_ent_admin_profile` for administrator account on PythonAPI Playground Enterprise
+
+On your machines, you need to create these profiles. We are in the process of making these profiles available on `notebooks.esri.com` site, so yours can run these notebooks readily. The overall idea is, our users will create corresponding profiles and run these against their own deployments.
+
 ## Accessing the GIS data
 The Python API team maintains an ArcGIS Enterprise running at https://pythonapi.playground.esri.com/portal/home/. You can access this Enterprise GIS from your notebooks using the credentials **username**: `arcgis_python` and **password**: `amazing_arcgis_123`. Any outputs, maps, layers etc. created by this account would be periodically erased.
 
@@ -14,10 +23,11 @@ Thus the data usage pattern is to first publish your content using `api_data_own
 See [How to embed map images in your notebook](https://github.com/Esri/arcgis-python-api/wiki/How-to-embed-map-images-in-your-notebooks) wiki for details. Submit your PRs with the maps embedded
 
 ## Submission checklist
- - [ ] Ensure your notebook has a title, introduction and a conclusion
+ - [ ] Ensure your notebook has a title, introduction, and a conclusion
+ - [ ] Ensure you are using profiles to connect to GIS
+ - [ ] The order of preference when choosing a GIS is, (1) PythonAPI playground portal (2) Geosaurus AGO Org. Ensure you are not hitting any other Orgs or using any accounts other than the standard ones described above.
  - [ ] Ensure your notebook file name has all lower characters, spaces replaced with dashes, no apostrophe or special characters
  - [ ] Spell check your notebook
  - [ ] Follow the coding guidelines article to structure your content
- - [ ] Publish and access all your data to pythonapi playground portal
  - [ ] Embed your map images
  - [ ] Ensure your notebook runs in a reliable fashion
