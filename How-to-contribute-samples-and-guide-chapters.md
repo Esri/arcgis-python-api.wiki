@@ -22,6 +22,15 @@ Thus the data usage pattern is to first publish your content using `api_data_own
 ## Embedding maps in your notebook
 See [How to embed map images in your notebook](https://github.com/Esri/arcgis-python-api/wiki/How-to-embed-map-images-in-your-notebooks) wiki for details. Submit your PRs with the maps embedded
 
+## Using images in your notebook
+Place all image files you want to reference in a notebook in this location: [arcgis-python-api/static/img/](https://github.com/Esri/arcgis-python-api/tree/master/static/img). Then, in a notebook, reference the image __relatively__ like `../../static/img/foo.png`
+
+Alternatively, [base-64 encode](https://www.base64-image.de/) your images and reference them like `<img src="base64strhere">`
+
+## Using links in your notebook
+
+If you want to reference another guide page from an existing guide page, use the full https://developers.arcgis.com/python/foo/bar/ path in a notebook
+
 ## Submission checklist
  - [ ] Ensure your notebook has a title, introduction, and a conclusion
  - [ ] Ensure you are using profiles to connect to GIS
