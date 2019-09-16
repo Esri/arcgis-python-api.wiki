@@ -32,6 +32,7 @@ Alternatively, [base-64 encode](https://www.base64-image.de/) your images and re
 If you want to reference another guide page from an existing guide page, use the full https://developers.arcgis.com/python/foo/bar/ path in a notebook
 
 ## Submission checklist
+ - [ ] Ensure your notebook file name is clear, descriptive, in lower cases and without spaces. You are allowed to use underscore or hyphen (dash).
  - [ ] Ensure your notebook has a title, introduction, and a conclusion
  - [ ] Ensure you are using profiles to connect to GIS
  - [ ] The order of preference when choosing a GIS is, (1) PythonAPI playground portal (2) Geosaurus AGO Org. Ensure you are not hitting any other Orgs or using any accounts other than the standard ones described above.
