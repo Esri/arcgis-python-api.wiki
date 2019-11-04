@@ -38,8 +38,8 @@ Below are some methods we employ to organize the content of guides and sample no
 3. **Provide sufficient context**. You are the expert in your article, which is why you are writing it. However, the reader may not be. Hence provide context by explaining the current problem, give an overview of your solution before you jump off into code. Most users will jump to specific sections of guide chapters to look for example code. So, please keep that in mind when providing explanations. An easy way is, at each sub-section, explain what you have done so far, and what you will be doing next.
 4. **Explain why**. Your notebook is likely doing a good job of explaining 'how to do' something. It is equally important to explain 'why' you are doing it. Readers remember 'why' more than 'how'. They can always look up the 'how' set of tasks.
 5. **Use graphics liberally**. If it helps, represent your [workflow in a flow chart](https://developers.arcgis.com/python/guide/orthomapping-guide-1/#Introduction) and embed it as a picture. Additionally, you can find relevant videos, images, story maps for your topic from credible sources and embed them. Ensure you are adequately citing references when the graphics are not yours.
-5. **Use `code` formatting**. When talking about aspects of the API - such as method names, class names, properties, etc. or while talking about a variable you defined earlier, use the markdown `code` formatting to refer to it.
-6. **Always name your function arguments**. Consider the following example
+6. **Use `code` formatting**. When talking about aspects of the API - such as method names, class names, properties, etc. or while talking about a variable you defined earlier, use the markdown `code` formatting to refer to it.
+7. **Always name your function arguments**. Consider the following example
 ```python
 prj_folder_item = gis.content.create_folder("myOrthomappingProject", "john.doe")
 ```
@@ -49,9 +49,10 @@ prj_folder_name = "myOrthomappingProject"
 prj_folder_item = gis.content.create_folder(folder=prj_folder_name, owner=portal_username)
 ```
 Both snippets do the same. However, the latter is more clear (even without using comments) to the reader as they get to know why you pass a string as the second argument. This becomes even more important when calling analysis functions that take multiple arguments.
-7. **Visualize your GIS data frequently**. When bringing in a new spatial dataset, plot it quickly on a map to show its extent and spatial characteristics. After each significant step, visualize the results you have achieved so far on a map. The same applies to non-spatial data that you may have in a DataFrame.
-8. **Re-use the API objects**. The Python API has a rich object notation to represent your GIS entities. When dealing with coordiantes, instead of handling them as dictionaries or lists of lists, represent them as `Point` objects. Similarly, when dealing with a JSON or dictionary of features and their attributes, instead of manipulating them as dictionaries, construct a `FeatureCollection` or `FeatureSet` and use the built-in methods and properties. You get the idea, this applies to all other aspects as well.
-9. **PEP 8**. This one is obvious. Name your variables in a clear, PEP8 compliant fashion.
+
+8. **Visualize your GIS data frequently**. When bringing in a new spatial dataset, plot it quickly on a map to show its extent and spatial characteristics. After each significant step, visualize the results you have achieved so far on a map. The same applies to non-spatial data that you may have in a DataFrame.
+9. **Re-use the API objects**. The Python API has a rich object notation to represent your GIS entities. When dealing with coordiantes, instead of handling them as dictionaries or lists of lists, represent them as `Point` objects. Similarly, when dealing with a JSON or dictionary of features and their attributes, instead of manipulating them as dictionaries, construct a `FeatureCollection` or `FeatureSet` and use the built-in methods and properties. You get the idea, this applies to all other aspects as well.
+10. **PEP 8**. This one is obvious. Name your variables in a clear, PEP8 compliant fashion.
 
 ## Submission checklist
  - [ ] Ensure your notebook file name is clear, descriptive, in lower cases and without spaces. You are allowed to use underscore or hyphen (dash).
