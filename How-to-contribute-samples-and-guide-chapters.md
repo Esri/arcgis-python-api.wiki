@@ -1,10 +1,15 @@
 First off, thank you for writing for the ArcGIS API for Python. Below are some guidelines to follow when writing your notebooks. These will help maintain the quality of content and help our CICD system integrate your articles and publish them on the https://developers.arcgis.com/python website in a semi-automated process.
 
+## Create a branch for your edits
+Earlier, we recommended contributors fork the repo, make changes and issue a PR. However this process makes collaborative editing of a PR tedious. Hence we **recommend creating a branch under then main repo** for your PRs. Name your branch as `<github_username>/<branch_name>` for easier tracking.
+
 ## Coding standards for your notebooks
-Check out this article https://www.esri.com/about/newsroom/wp-content/uploads/2018/11/coding-standards-jupyter-ntbk.pdf for some guidelines on how to structure your notebooks and make them more reader-friendly
+Check out this article https://www.esri.com/about/newsroom/wp-content/uploads/2018/11/coding-standards-jupyter-ntbk.pdf for some guidelines on how to structure your notebooks and make them more reader-friendly.
 
 ## Creating GIS connection
-To promote secure practices, create GIS connections using [profiles](https://developers.arcgis.com/python/guide/working-with-different-authentication-schemes/#Storing-your-credentialls-locally). We use the following reserved profile names 
+The preferred way to experience these notebooks is though [ArcGIS Notebooks](https://www.esri.com/en-us/arcgis/products/arcgis-notebooks/overview) available in ArcGIS Online, Pro, Enterprise environments. To let your notebooks work in a broad range of such environments, create your GIS connections using **home** mode as shown here: **`gis = GIS('home')`**.
+
+When connecting to other servers, create GIS connections using [profiles](https://developers.arcgis.com/python/guide/working-with-different-authentication-schemes/#Storing-your-credentialls-locally). We use the following reserved profile names 
  - `your_online_profile` for `arcgis_python` account on ArcGIS Geosaurus Org
  - `your_online_admin_profile` for notebooks that require administrative creds to run against AGO (very few notebooks fall under this category)
  - `your_enterprise_profile` for `arcgis_python` account on PythonAPI Playground Enterprise
