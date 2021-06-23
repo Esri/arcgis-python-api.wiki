@@ -1,7 +1,7 @@
 First off, thank you for writing for the ArcGIS API for Python. Below are some guidelines to follow when writing your notebooks. These will help maintain the quality of content and help our CICD system integrate your articles and publish them on the https://developers.arcgis.com/python website in a semi-automated process.
 
 ## Create a branch for your edits
-Earlier, we recommended contributors fork the repo, make changes and issue a PR. However this process makes collaborative editing of a PR tedious. Hence we **recommend creating a branch under then main repo** for your PRs. Name your branch as `<github_username>/<branch_name>` for easier tracking.
+Earlier, we recommended contributors fork the repo, make changes and issue a PR. However this process makes collaborative editing of a PR tedious. Hence we **recommend creating a branch under this repo** for your PRs. Name your branch as `<github_username>/<branch_name>` for easier tracking. Commit all your changes in your branch, push up your changes and send a PR to the `main / master` branch. The PR review process will start after this.
 
 ## Coding standards for your notebooks
 Check out this article https://www.esri.com/about/newsroom/wp-content/uploads/2018/11/coding-standards-jupyter-ntbk.pdf for some guidelines on how to structure your notebooks and make them more reader-friendly.
@@ -17,10 +17,18 @@ When connecting to other servers, create GIS connections using [profiles](https:
 
 On your machines, you need to create these profiles. We are in the process of making these profiles available on `notebooks.esri.com` site, so yours can run these notebooks readily. The overall idea is, our users will create corresponding profiles and run these against their own deployments.
 
-## Accessing the GIS data
-The Python API team maintains an ArcGIS Enterprise running at https://pythonapi.playground.esri.com/portal/home/. You can access this Enterprise GIS from your notebooks using the credentials **username**: `arcgis_python` and **password**: `amazing_arcgis_123`. Any outputs, maps, layers, etc. created by this account would be periodically erased.
+## Publishing your GIS data
+The Python API team maintains 
+ 
+ - An ArcGIS Online org: https://geosaurus.maps.arcgis.com and 
+ - An ArcGIS Enterprise org: https://pythonapi.playground.esri.com/portal/home/
 
-To publish the layers required for your notebooks, use a different account: **username**: `api_data_owner`, **password**: email the maintainers of this repo. Once you publish the layers, delete protect it and share it for all in the organization. Share the original data (for features, zip up the shapefile or file geodatabase, for rasters, zip up the geoTIFF or imagery files) and upload it as an item inside the `original_data` folder.
+To publish the layers required for your notebooks, use the **data owner account** on the Geosaurus Online org. If Online does not support your layer, then publish it on the Enterprise Org.
+
+ - **username**: `api_data_owner`, 
+ - **password**: email the maintainers of this repo. 
+
+Once you publish the layers, delete protect it and share it publicly. Share the original data (for features, zip up the shapefile or file geodatabase, for rasters, zip up the geoTIFF or imagery files) and upload it as an item inside the `original_data` folder.
 
 Thus the data usage pattern is to first publish your content using `api_data_owner` manually and then access it in the notebooks using the account `arcgis_python`. Esri holds ownership of the data you publish.
 
@@ -63,9 +71,8 @@ Both snippets do the same. However, the latter is more clear (even without using
  - [ ] Ensure your notebook file name is clear, descriptive, in lower cases and without spaces. You are allowed to use underscore or hyphen (dash).
  - [ ] Ensure your notebook has a title, introduction, and a conclusion
  - [ ] Ensure you are using profiles to connect to GIS
- - [ ] The order of preference when choosing a GIS is, (1) PythonAPI playground portal (2) Geosaurus AGO Org. Ensure you are not hitting any other Orgs or using any accounts other than the standard ones described above.
- - [ ] Ensure your notebook file name has all lower characters, spaces replaced with dashes, no apostrophe or special characters
- - [ ] Spell check your notebook
+ - [ ] The order of preference when choosing a GIS is, (1) Geosaurus AGO Org, (2) PythonAPI playground portal . Ensure you are not hitting any other Orgs or using any accounts other than the standard ones described above.
+ - [ ] Spell check your notebook. You can copy text into MS Word or other spell check software.
  - [ ] Follow the coding guidelines article to structure your content
  - [ ] Embed your map images
  - [ ] Ensure your notebook runs in a reliable fashion
