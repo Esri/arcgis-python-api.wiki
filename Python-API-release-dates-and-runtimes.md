@@ -22,8 +22,8 @@ The ArcGIS API for Python can be installed independently (via `conda` or `pip`) 
 | 1.5.0   | Aug 16, 2018 |            |                      |                  |
 | 1.5.1   | Nov 08, 2018 | 2.3        |                      |                  |
 | 1.5.2   | Dec 05, 2018 |            |                      |                  |
-| 1.6.0   | Feb 13, 2019 | 2.4        | Runtime v1, 10.7     |                  |
-| 1.6.1   | May 08, 2019 |            | Runtime v2, 10.7.1   | Jul 2019         |
+| 1.6.0   | Feb 13, 2019 |            | Runtime v1, 10.7     |                  |
+| 1.6.1   | May 08, 2019 | 2.4        | Runtime v2, 10.7.1   | Jul 2019         |
 | 1.6.2   | Jun 27, 2019 |            |                      |                  |
 | 1.7.0   | Oct 31, 2019 | 2.5        | Runtime v3, 10.8     | Dec 2019         |
 | 1.7.1   | Jan 27, 2020 |            |                      |                  |
